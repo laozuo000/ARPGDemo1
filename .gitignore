@@ -1,0 +1,32 @@
+
+# 1. 先忽略所有文件和目录，再放开目录让 Git 可以遍历
+*
+!*/
+
+# 2. 只放行源码文件
+!*.cs
+!*.shader
+
+# 3. 保留仓库说明与忽略规则
+!.gitignore
+!README.md
+
+# 4. 保留构建脚本（不需要可删掉这一行）
+!/Tools/BuildWindows.ps1
+
+# 5. 第三方素材包里的示例代码也不要
+/Assets/Synty/
+/Assets/Vendor/
+/Assets/TutorialInfo/
+
+# 6. 这些目录即使出现代码也不收录
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.vs/
+/.vscode/
+/.idea/
